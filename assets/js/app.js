@@ -6,7 +6,8 @@ const userid=document.getElementById("userid");
 const addbtn=document.getElementById("addbtn");
 const updatebtn=document.getElementById("updatebtn");
 //xmlHttpRequest(callback)or fetch(promise)
-const BASE_URL =`https://jsonplaceholder.typicode.com/test`
+
+const BASE_URL =`https://jsonplaceholder.typicode.com/v1`//qa
 
 const POSTS_URL=`${BASE_URL}/posts`//we want the data from backend
 //create a instance/object of xmlhttpRequest
